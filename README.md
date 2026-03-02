@@ -1,0 +1,1 @@
+Foi utilizada a linguagem HTML para criar a estrutura da página, como o título, campo de busca e botão, CSS para definir o estilo visual da página, e JavaScript para adicionar a funcionalidade de buscar o jogo e mostrar o resultado na tela.
